@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-data | Bibi Khuteja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambience-layer" aria-hidden="true">
+    <div class="moon-glow"></div>
+    <div class="moon-disc"></div>
+    <div class="forest-mist"></div>
+    <svg class="forest-silhouette" viewBox="0 0 1440 160" preserveAspectRatio="none">
+      <path fill="#061412" d="M0,160 L0,118 L36,92 L72,126 L112,74 L154,122 L196,84 L236,124 L276,68 L318,118 L360,90 L402,128 L444,72 L488,120 L530,86 L574,126 L618,64 L664,120 L708,88 L752,126 L796,76 L840,122 L884,82 L928,126 L972,66 L1018,120 L1062,88 L1106,124 L1150,74 L1194,122 L1238,84 L1282,126 L1326,72 L1372,118 L1408,94 L1440,120 L1440,160 Z"/>
+    </svg>
+    <div class="lantern-particles" id="lanternParticles"></div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand-link">
+        <span class="brand-orb" aria-hidden="true"></span>
+        <span>Bibi Khuteja</span>
+      </a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <div class="glass-card page-banner reveal-item">
+      <div>
+        <span class="eyebrow-badge">Personal Profile</span>
+        <h1>Personal Bio-data</h1>
+        <p>Bibi Khuteja &middot; CSE Student &amp; Aspiring Web Developer</p>
+      </div>
+      <div class="action-row no-print">
+        <button type="button" id="printPdfBtn" class="btn btn-gold">Print / Save as PDF</button>
+      </div>
+    </div>
+
+    <section class="glass-card reveal-item" aria-labelledby="biodata-heading">
+      <div class="section-header">
+        <h2 id="biodata-heading" class="section-title">Personal &amp; Contact Details</h2>
+      </div>
+      <table class="biodata-table">
+        <tbody>
+          <tr>
+            <th scope="row">Full Name</th>
+            <td>Bibi Khuteja</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of Birth</th>
+            <td>5 October 2006 (05/10/2006)</td>
+          </tr>
+          <tr>
+            <th scope="row">Languages Known</th>
+            <td>English, Hindi, Kannada</td>
+          </tr>
+          <tr>
+            <th scope="row">Hobbies &amp; Interests</th>
+            <td>Playing, Writing, Reading Books, Painting</td>
+          </tr>
+          <tr>
+            <th scope="row">Location</th>
+            <td>Shivamogga, Karnataka</td>
+          </tr>
+          <tr>
+            <th scope="row">Email</th>
+            <td><a href="mailto:khutejak84@gmail.com">khutejak84@gmail.com</a></td>
+          </tr>
+          <tr>
+            <th scope="row">Phone</th>
+            <td><a href="tel:8431516998">8431516998</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div class="action-row no-print" style="margin-top: 1.5rem;">
+      <a href="index.html" class="btn btn-glass">Back to Home</a>
+      <a href="resume.html" class="btn btn-glass">View Resume</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Bibi Khuteja &middot; Shivamogga, Karnataka &middot; BCSL504 Web Technology Lab</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Bibi Khuteja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambience-layer" aria-hidden="true">
+    <div class="moon-glow"></div>
+    <div class="moon-disc"></div>
+    <div class="forest-mist"></div>
+    <svg class="forest-silhouette" viewBox="0 0 1440 160" preserveAspectRatio="none">
+      <path fill="#061412" d="M0,160 L0,118 L36,92 L72,126 L112,74 L154,122 L196,84 L236,124 L276,68 L318,118 L360,90 L402,128 L444,72 L488,120 L530,86 L574,126 L618,64 L664,120 L708,88 L752,126 L796,76 L840,122 L884,82 L928,126 L972,66 L1018,120 L1062,88 L1106,124 L1150,74 L1194,122 L1238,84 L1282,126 L1326,72 L1372,118 L1408,94 L1440,120 L1440,160 Z"/>
+    </svg>
+    <div class="lantern-particles" id="lanternParticles"></div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand-link">
+        <span class="brand-orb" aria-hidden="true"></span>
+        <span>Bibi Khuteja</span>
+      </a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <div class="glass-card page-banner reveal-item">
+      <div>
+        <span class="eyebrow-badge">Curriculum Vitae</span>
+        <h1>Bibi Khuteja</h1>
+        <p>CSE Student &amp; Aspiring Web Developer &middot; Shivamogga, Karnataka</p>
+        <div class="contact-strip" style="margin-top: 0.9rem; margin-bottom: 0;">
+          <span class="contact-chip">Email: <a href="mailto:khutejak84@gmail.com">khutejak84@gmail.com</a></span>
+          <span class="contact-chip">Phone: <a href="tel:8431516998">8431516998</a></span>
+        </div>
+      </div>
+      <div class="action-row no-print">
+        <button type="button" id="printPdfBtn" class="btn btn-gold">Print / Save as PDF</button>
+      </div>
+    </div>
+
+    <section class="section-block" aria-labelledby="education-heading">
+      <div class="section-header">
+        <h2 id="education-heading" class="section-title">Education</h2>
+      </div>
+      <div class="grid-3">
+        <article class="glass-card edu-item reveal-item">
+          <div class="card-kicker">Undergraduate</div>
+          <h3 class="edu-degree">B.E. in Computer Science and Engineering (CSE)</h3>
+          <span class="edu-score">2nd Year CGPA: 7.5</span>
+        </article>
+
+        <article class="glass-card edu-item reveal-item">
+          <div class="card-kicker">Pre-University</div>
+          <h3 class="edu-degree">2nd PUC</h3>
+          <span class="edu-score">78%</span>
+        </article>
+
+        <article class="glass-card edu-item reveal-item">
+          <div class="card-kicker">Secondary School</div>
+          <h3 class="edu-degree">SSLC</h3>
+          <span class="edu-score">82%</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="internship-heading">
+      <div class="section-header">
+        <h2 id="internship-heading" class="section-title">Internship</h2>
+      </div>
+      <article class="glass-card reveal-item">
+        <div class="card-kicker">Web Development</div>
+        <h3 class="card-title">Codomax &mdash; Online Internship in Web Development</h3>
+        <p class="card-text">
+          Gained practical experience in designing and building responsive web pages using core front-end technologies and structured programming practices.
+        </p>
+      </article>
+    </section>
+
+    <section class="section-block" aria-labelledby="skills-heading">
+      <div class="section-header">
+        <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+      </div>
+      <div class="glass-card reveal-item">
+        <div class="skill-pills">
+          <span class="skill-pill"><span class="skill-dot" aria-hidden="true"></span>Java</span>
+          <span class="skill-pill"><span class="skill-dot" aria-hidden="true"></span>HTML</span>
+          <span class="skill-pill"><span class="skill-dot" aria-hidden="true"></span>CSS</span>
+          <span class="skill-pill"><span class="skill-dot" aria-hidden="true"></span>JavaScript</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <h2 id="projects-heading" class="section-title">Projects</h2>
+      </div>
+      <div class="grid-2">
+        <article class="glass-card reveal-item">
+          <div class="card-kicker">Web &amp; Civic Tech</div>
+          <h3 class="card-title">Intelligent Civic Complaint Management Platform</h3>
+          <p class="card-text">
+            A smart system to streamline filing, tracking, and resolving civic issues efficiently.
+          </p>
+        </article>
+
+        <article class="glass-card reveal-item">
+          <div class="card-kicker">Machine Learning</div>
+          <h3 class="card-title">Credit Card Fraud Detection using Machine Learning</h3>
+          <p class="card-text">
+            An ML-based solution to detect and flag potentially fraudulent credit card transactions.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="certificates-heading">
+      <div class="section-header">
+        <h2 id="certificates-heading" class="section-title">Certificates</h2>
+      </div>
+      <div class="cert-grid reveal-item">
+        <div class="cert-card">
+          <span class="cert-label">Verified Credential</span>
+          <span class="cert-issuer">HackerRank</span>
+        </div>
+        <div class="cert-card">
+          <span class="cert-label">Verified Credential</span>
+          <span class="cert-issuer">Infosys Springboard</span>
+        </div>
+        <div class="cert-card">
+          <span class="cert-label">Verified Credential</span>
+          <span class="cert-issuer">NPTEL &mdash; Java Programming</span>
+        </div>
+        <div class="cert-card">
+          <span class="cert-label">Verified Credential</span>
+          <span class="cert-issuer">Microsoft</span>
+        </div>
+        <div class="cert-card">
+          <span class="cert-label">Verified Credential</span>
+          <span class="cert-issuer">Google</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Bibi Khuteja &middot; Shivamogga, Karnataka &middot; BCSL504 Web Technology Lab</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
